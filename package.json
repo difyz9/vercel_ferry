@@ -1,0 +1,6 @@
+{
+  "name": "vercel-ferry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-provider AI API proxy on Vercel Edge"
+}

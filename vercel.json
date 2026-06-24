@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/v1/(.*)", "destination": "/api/grok" },
+    { "source": "/xai/v1/(.*)", "destination": "/api/grok" },
+    { "source": "/openai/v1/(.*)", "destination": "/api/grok" }
+  ]
+}
